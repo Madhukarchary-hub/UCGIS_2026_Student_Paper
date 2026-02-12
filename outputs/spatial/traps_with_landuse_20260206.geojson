@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "traps_with_landuse_20260206",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Trap": "13421 Leopard St", "Longitude": -97.62849, "Latitude": 27.85617, "Mean_Count": 3.0, "index_right": 2385, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.62849, 27.85617 ] } },
+{ "type": "Feature", "properties": { "Trap": "14202 Commodores", "Longitude": -97.22582, "Latitude": 27.61883, "Mean_Count": 9.3, "index_right": 1911, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.22582, 27.61883 ] } },
+{ "type": "Feature", "properties": { "Trap": "1702 Horne Rd", "Longitude": -97.42934, "Latitude": 27.75921, "Mean_Count": 0.5, "index_right": 17359, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.42934, 27.75921 ] } },
+{ "type": "Feature", "properties": { "Trap": "2120 Rand Morgan", "Longitude": -97.54726, "Latitude": 27.82132, "Mean_Count": 2.8, "index_right": 2342, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.54726, 27.82132 ] } },
+{ "type": "Feature", "properties": { "Trap": "2626 Holly", "Longitude": -97.42769, "Latitude": 27.72451, "Mean_Count": 0.8, "index_right": 2034, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.42769, 27.72451 ] } },
+{ "type": "Feature", "properties": { "Trap": "337 Yorktown", "Longitude": -97.30202, "Latitude": 27.61943, "Mean_Count": 13.2, "index_right": 12539, "TAG": "Low-Density Residential" }, "geometry": { "type": "Point", "coordinates": [ -97.30202, 27.61943 ] } },
+{ "type": "Feature", "properties": { "Trap": "3818 Surfside Blvd", "Longitude": -97.38621, "Latitude": 27.82494, "Mean_Count": 5.1, "index_right": 10307, "TAG": "Permanent Open Space" }, "geometry": { "type": "Point", "coordinates": [ -97.38621, 27.82494 ] } },
+{ "type": "Feature", "properties": { "Trap": "402 Hanger Ln", "Longitude": -97.50113, "Latitude": 27.77913, "Mean_Count": 11.2, "index_right": 10893, "TAG": "Transportation" }, "geometry": { "type": "Point", "coordinates": [ -97.50113, 27.77913 ] } },
+{ "type": "Feature", "properties": { "Trap": "4645 Kostoryz", "Longitude": -97.40904, "Latitude": 27.73575, "Mean_Count": 1.4, "index_right": 2068, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.40904, 27.73575 ] } },
+{ "type": "Feature", "properties": { "Trap": "4917 Holly", "Longitude": -97.38777, "Latitude": 27.70336, "Mean_Count": 1.5, "index_right": 1983, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.38777, 27.70336 ] } },
+{ "type": "Feature", "properties": { "Trap": "5325 Greely", "Longitude": -97.35467, "Latitude": 27.71633, "Mean_Count": 1.4, "index_right": 2018, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.35467, 27.71633 ] } },
+{ "type": "Feature", "properties": { "Trap": "6300 Ocean Dr", "Longitude": -97.3295, "Latitude": 27.71411, "Mean_Count": 4.7, "index_right": 3358, "TAG": "Institutional" }, "geometry": { "type": "Point", "coordinates": [ -97.3295, 27.71411 ] } },
+{ "type": "Feature", "properties": { "Trap": "6869 Yorktown Blvd", "Longitude": -97.37368, "Latitude": 27.65488, "Mean_Count": 3.9, "index_right": 9559, "TAG": "Permanent Open Space" }, "geometry": { "type": "Point", "coordinates": [ -97.37368, 27.65488 ] } },
+{ "type": "Feature", "properties": { "Trap": "7335 Everhart", "Longitude": -97.4083, "Latitude": 27.67689, "Mean_Count": 3.3, "index_right": 5605, "TAG": "Medium-Density Residential" }, "geometry": { "type": "Point", "coordinates": [ -97.4083, 27.67689 ] } },
+{ "type": "Feature", "properties": { "Trap": "8545 S. Staples", "Longitude": -97.40657, "Latitude": 27.65289, "Mean_Count": 17.7, "index_right": 1922, "TAG": "Government" }, "geometry": { "type": "Point", "coordinates": [ -97.40657, 27.65289 ] } }
+]
+}

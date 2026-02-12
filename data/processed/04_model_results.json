@@ -1,0 +1,53 @@
+{
+  "hurdle_model": {
+    "mae_mean": 4.761648168666015,
+    "mae_std": 2.318728161518942,
+    "rmse_mean": 15.572841015373879,
+    "rmse_std": 10.307518432265017,
+    "r2_mean": 0.13944984951336512,
+    "r2_std": 0.0716623712207413,
+    "stage1_auc": 0.7702926952294213
+  },
+  "random_forest_log": {
+    "mae_mean": 4.902615806337325,
+    "mae_std": 2.4724817499265055,
+    "rmse_mean": 16.068335837634585,
+    "rmse_std": 10.732768638421328,
+    "r2_mean": 0.11205588714746376,
+    "r2_std": 0.07969010377379658,
+    "r2_log_mean": 0.2772645130058942
+  },
+  "xgboost_poisson": {
+    "mae_mean": 5.23933869216591,
+    "mae_std": 2.199555466526742,
+    "rmse_mean": 15.684965172646704,
+    "rmse_std": 9.826535820968026,
+    "r2_mean": -0.03552515233403704,
+    "r2_std": 0.4036850233115028
+  },
+  "xgboost_tweedie": {
+    "mae_mean": 4.955691945183207,
+    "mae_std": 2.196565219103614,
+    "rmse_mean": 15.878885253658623,
+    "rmse_std": 9.825192435371001,
+    "r2_mean": -0.11354759175015457,
+    "r2_std": 0.506826824566589
+  },
+  "best_model": "Hurdle",
+  "top_features_shap": [
+    "prev_count",
+    "trap_avg_count",
+    "precip_cum7_lag7",
+    "temp_max_lag7",
+    "precip_cum14_lag7",
+    "temp_mean_lag14",
+    "temp_mean_lag7",
+    "temp_max_lag14",
+    "temp_min_lag14",
+    "temp_min_lag7"
+  ],
+  "cv_folds": 5,
+  "n_features": 15,
+  "n_samples": 1921,
+  "zero_pct": 46.954711087975014
+}

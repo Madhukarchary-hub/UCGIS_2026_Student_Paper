@@ -1,0 +1,87 @@
+{
+  "analysis_date": "2026-02-06 15:01:47",
+  "study_area": "Corpus Christi, TX",
+  "data_period": "May 2024 - September 2025",
+  "existing_network": {
+    "total_traps": 15,
+    "total_coverage_mi2": 256.89,
+    "avg_coverage_mi2": 17.13,
+    "avg_nearest_neighbor_mi": 2.91
+  },
+  "model_performance": {
+    "random_forest": {
+      "cv_mae": -5.0,
+      "training_r2": 0.553,
+      "training_rmse": 12.5
+    },
+    "xgboost": {
+      "cv_mae": -5.26,
+      "training_r2": 0.995,
+      "training_rmse": 1.35
+    }
+  },
+  "top_predictors": [
+    "prev_count",
+    "trap_count_roll5",
+    "trap_count_roll3",
+    "precip_cum14_lag14",
+    "humidity_lag7",
+    "temp_mean_lag14",
+    "precip_cum14_lag7",
+    "trap_avg_count",
+    "precip_cum7_lag7",
+    "humidity_lag14"
+  ],
+  "kriging_results": {
+    "min_prediction": 1.4,
+    "max_prediction": 14.06,
+    "mean_prediction": 5.78
+  },
+  "coverage_gaps": {
+    "num_gaps": 2,
+    "gap_traps": [
+      "14202 Commodores",
+      "8545 S. Staples"
+    ]
+  },
+  "recommendations": {
+    "num_new_traps": 5,
+    "new_trap_locations": [
+      {
+        "rank": 1,
+        "latitude": 27.6493,
+        "longitude": -97.4383,
+        "land_use": "Government",
+        "priority_score": 0.78
+      },
+      {
+        "rank": 2,
+        "latitude": 27.6521,
+        "longitude": -97.2818,
+        "land_use": "Permanent Open Space",
+        "priority_score": 0.75
+      },
+      {
+        "rank": 3,
+        "latitude": 27.6128,
+        "longitude": -97.331,
+        "land_use": "Government",
+        "priority_score": 0.75
+      },
+      {
+        "rank": 4,
+        "latitude": 27.8117,
+        "longitude": -97.4696,
+        "land_use": "Institutional",
+        "priority_score": 0.74
+      },
+      {
+        "rank": 5,
+        "latitude": 27.7361,
+        "longitude": -97.4875,
+        "land_use": "Transportation",
+        "priority_score": 0.74
+      }
+    ]
+  }
+}

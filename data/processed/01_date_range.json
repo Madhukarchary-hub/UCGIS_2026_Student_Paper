@@ -1,0 +1,10 @@
+{
+  "first_trap_date": "2024-05-07",
+  "last_trap_date": "2025-09-30",
+  "weather_start_date": "2024-04-02",
+  "weather_end_date": "2025-09-30",
+  "center_latitude": 27.72385,
+  "center_longitude": -97.40783266666668,
+  "n_traps": 15,
+  "n_collection_days": 172
+}

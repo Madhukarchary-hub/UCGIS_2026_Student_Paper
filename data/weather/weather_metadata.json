@@ -1,0 +1,15 @@
+{
+  "weather_source": "NOAA National Centers for Environmental Information",
+  "dataset": "Global Historical Climatology Network Daily (GHCND)",
+  "station_id": "GHCND:USW00012924",
+  "station_name": "Corpus Christi International Airport",
+  "station_coordinates": {
+    "lat": 27.7733,
+    "lon": -97.513
+  },
+  "date_range": "2024-04-02 to 2025-09-30",
+  "interpolation_method": "linear interpolation for missing dates",
+  "citation": "Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012: An overview of the Global Historical Climatology Network-Daily Database. Journal of Atmospheric and Oceanic Technology, 29, 897-910.",
+  "access_date": "2026-02-09",
+  "url": "https://www.ncei.noaa.gov/cdo-web/"
+}

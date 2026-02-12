@@ -1,0 +1,40 @@
+# Mosquito Forecasting Project - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0          # For reading Excel files
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning (for modeling phase)
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+shap>=0.43.0             # For model interpretability
+
+# Spatial Analysis
+pyproj>=3.6.0            # Coordinate transformations
+pykrige>=1.7.0           # Kriging interpolation
+pysal>=23.7              # Spatial statistics
+geopandas>=0.14.0        # Geospatial data handling
+
+# Time Series Analysis
+statsmodels>=0.14.0      # For STL decomposition, ARIMA
+scipy>=1.11.0            # Statistical functions
+
+# Weather Data API (optional - for real weather data)
+openmeteo-requests>=1.0.0
+requests-cache>=1.1.0
+retry-requests>=2.0.0
+
+# Jupyter Environment
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Utilities
+tqdm>=4.66.0             # Progress bars
+python-dateutil>=2.8.0   # Date parsing

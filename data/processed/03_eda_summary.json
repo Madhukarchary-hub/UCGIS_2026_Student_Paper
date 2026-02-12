@@ -1,0 +1,43 @@
+{
+  "data_overview": {
+    "total_observations": 2580,
+    "n_traps": 15,
+    "n_collection_days": 172,
+    "date_range_start": "2024-05-07",
+    "date_range_end": "2025-09-30",
+    "total_mosquitoes_captured": 11416
+  },
+  "count_statistics": {
+    "mean": 5.47,
+    "std": 18.32,
+    "median": 1.0,
+    "max": 436,
+    "zero_count_pct": 37.9,
+    "skewness": 11.14,
+    "kurtosis": 190.96
+  },
+  "trap_inequality": {
+    "top_trap": "8545 S. Staples St",
+    "top_trap_pct": 23.9,
+    "top_4_traps_pct": 70.60000000000001,
+    "n_traps_for_80pct": 6
+  },
+  "weather_correlations": {
+    "temp_mean": {
+      "peak_lag": 28,
+      "peak_correlation": 0.19
+    },
+    "temp_max": {
+      "peak_lag": 18,
+      "peak_correlation": 0.137
+    },
+    "temp_min": {
+      "peak_lag": 9,
+      "peak_correlation": 0.237
+    },
+    "precipitation": {
+      "peak_lag": 8,
+      "peak_correlation": 0.263
+    }
+  }
+}

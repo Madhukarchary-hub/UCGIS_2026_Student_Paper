@@ -1,0 +1,30 @@
+{
+  "trap_network": {
+    "n_traps": 15,
+    "spatial_extent_ns_km": 26.344739999999963,
+    "spatial_extent_ew_km": 39.56522911191848,
+    "mean_inter_trap_distance_km": 15.193477347889566,
+    "min_inter_trap_distance_km": 2.2207067551327566,
+    "max_inter_trap_distance_km": 47.61298496718296
+  },
+  "semivariogram": {
+    "best_model": "Gaussian",
+    "nugget": 68.3884801145495,
+    "sill": 26.48134047787904,
+    "range_km": 2.0803643172440824
+  },
+  "global_morans_i": {
+    "I": 0.11432852692205352,
+    "expected_I": -0.07142857142857142,
+    "z_score": 1.509868338539152,
+    "p_value": 0.13107702303280264,
+    "significant": false
+  },
+  "lisa": {
+    "hot_spots": 1,
+    "cold_spots": 4,
+    "high_low_outliers": 1,
+    "low_high_outliers": 0,
+    "not_significant": 9
+  }
+}

@@ -1,0 +1,81 @@
+Folder PATH listing for volume TAMUCC
+Volume serial number is A07A-1105
+F:.
+¦   folder_structure.txt
+¦   README.md
+¦   requirements.txt
+¦   
++---data
+¦   +---processed
+¦   ¦       mosquito_modeling_data.csv
+¦   ¦       mosquito_modeling_ready.csv
+¦   ¦       
+¦   +---raw
+¦   ¦       Vector_Control_Merged_Updated.xlsx
+¦   ¦       
+¦   +---spatial
+¦   ¦       christi_city_limits.geojson
+¦   ¦       corpus_christi_land_use.geojson
+¦   ¦       
+¦   +---weather
+¦           weather_features.csv
+¦           
++---docs
+¦       Feb_5_Draft_Spatiotemporal_Forecasting_Paper.docx
+¦       
++---figures
+¦   ¦   correlation_heatmap.png
+¦   ¦   eda_visualizations.png
+¦   ¦   
+¦   +---publication
+¦           Fig1_StudyArea.png
+¦           Fig2_STL_Decomposition.png
+¦           Fig3_CrossCorrelation.png
+¦           Fig4_ModelPerformance.png
+¦           Fig5_Kriging.png
+¦           Fig6_Voronoi.png
+¦           Fig7_MCLP.png
+¦           Fig8_ChangePoint.png
+¦           Fig9_DLNM.png
+¦           
++---notebooks
+¦   ¦   Mosquito_Forecasting_Data_Preparation.ipynb
+¦   ¦   
+¦   +---.ipynb_checkpoints
+¦   ¦       Mosquito_Forecasting_Data_Preparation-checkpoint.ipynb
+¦   ¦       
+¦   +---outputs
++---outputs
+¦   ¦   mosquito_modeling_complete_20260206.csv
+¦   ¦   
+¦   +---models
+¦   ¦       feature_list_20260206.json
+¦   ¦       random_forest_model_20260206.pkl
+¦   ¦       xgboost_model_20260206.pkl
+¦   ¦       
+¦   +---predictions
+¦   ¦       autocorrelation_results_20260206.csv
+¦   ¦       change_point_results_20260206.csv
+¦   ¦       coverage_gaps_20260206.csv
+¦   ¦       coverage_statistics_20260206.csv
+¦   ¦       cross_correlation_results_20260206.csv
+¦   ¦       dlnm_results_20260206.csv
+¦   ¦       model_predictions_20260206.csv
+¦   ¦       nearest_neighbor_distances_20260206.csv
+¦   ¦       optimal_lags_20260206.csv
+¦   ¦       rf_feature_importance_20260206.csv
+¦   ¦       xgb_feature_importance_20260206.csv
+¦   ¦       
+¦   +---reports
+¦   ¦       analysis_summary_20260206.json
+¦   ¦       
+¦   +---spatial
+¦           kriging_predictions_20260206.csv
+¦           mclp_optimal_traps_20260206.csv
+¦           recommended_new_traps_20260206.geojson
+¦           traps_with_landuse_20260206.geojson
+¦           voronoi_coverage_20260206.geojson
+¦           
++---src
+        mosquito_feature_engineering.py
+        

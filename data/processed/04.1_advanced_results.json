@@ -1,0 +1,72 @@
+{
+  "best_model": "LightGBM_Tuned",
+  "best_mae": 4.498318664292259,
+  "best_r2": 0.09963460540550015,
+  "improvement_mae_pct": 5.497507052683635,
+  "improvement_r2_pct": -28.32042776582724,
+  "original_mae": 4.76,
+  "original_r2": 0.139,
+  "models": {
+    "XGBoost_Tuned": {
+      "mae_mean": 4.521605685612302,
+      "mae_std": 2.2411711230309637,
+      "rmse_mean": 15.135021614125481,
+      "r2_mean": 0.16751483043586574
+    },
+    "LightGBM_Tuned": {
+      "mae_mean": 4.498318664292259,
+      "mae_std": 2.166061733411696,
+      "rmse_mean": 15.188882117099519,
+      "r2_mean": 0.09963460540550015
+    },
+    "CatBoost": {
+      "mae_mean": 4.92548121225561,
+      "mae_std": 2.510135402289509,
+      "rmse_mean": 16.027885901608983,
+      "r2_mean": 0.09361338316963852
+    },
+    "Hurdle_Improved": {
+      "mae_mean": 4.772223774166201,
+      "mae_std": 2.380747725299813,
+      "rmse_mean": 15.534835400089623,
+      "r2_mean": 0.15295309288832543
+    },
+    "Stacking": {
+      "mae_mean": 5.194277591482221,
+      "mae_std": 2.2971022616716916,
+      "rmse_mean": 14.788013595143871,
+      "r2_mean": 0.18784654980504398
+    },
+    "Weighted_Avg": {
+      "mae_mean": 4.645982422908558,
+      "mae_std": 2.2739252075167244,
+      "rmse_mean": 15.183168665172023,
+      "r2_mean": 0.18399737582165135
+    }
+  },
+  "top_features": [
+    "trap_count_roll5",
+    "prev_count",
+    "trap_avg_count",
+    "trap_count_roll3",
+    "Latitude",
+    "wind_speed_mean",
+    "wind_speed_mean_lag21",
+    "Longitude",
+    "wind_speed_mean_lag7",
+    "temp_mean_lag28"
+  ],
+  "n_features": 89,
+  "n_samples": 1921,
+  "tuned_xgb_params": {
+    "tweedie_power": 1.1042215523322338,
+    "n_estimators": 497,
+    "max_depth": 9,
+    "learning_rate": 0.10767830222041219,
+    "min_child_weight": 18,
+    "subsample": 0.6945056225999373,
+    "colsample_bytree": 0.7048367361748292,
+    "reg_alpha": 4.694221200463742e-08,
+    "reg_lambda": 9.665507853342099
+  }
+}
